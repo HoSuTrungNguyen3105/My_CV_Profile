@@ -1,0 +1,23 @@
+{
+	"navigation": {
+		"about": "Giới thiệu",
+		"blog": "Blog",
+		"projects": "Dự án",
+		"contact": "Liên hệ",
+		"support": "Hỗ trợ tôi",
+		"downloadCv": "Tải CV"
+	},
+	"footer": {
+		"resume": "Hồ sơ",
+		"privacyPolicy": "Chính sách bảo mật",
+		"termsOfService": "Điều khoản dịch vụ",
+		"manageCookies": "Quản lý cookies",
+		"navigation": "Điều hướng",
+		"support": "Hỗ trợ",
+		"information": "Thông tin",
+		"partners": "Đối tác",
+		"language": "Ngôn ngữ",
+		"social": "Mạng xã hội",
+		"translate": "Dịch thuật"
+	}
+}

@@ -1,0 +1,80 @@
+{
+	"compilerOptions": {
+		"target": "es5",
+		"lib": [
+			"dom",
+			"dom.iterable",
+			"esnext"
+		],
+		"allowJs": true,
+		"types": [
+			"node"
+		],
+		"skipLibCheck": true,
+		"strict": true,
+		"forceConsistentCasingInFileNames": true,
+		"noEmit": true,
+		"esModuleInterop": true,
+		"module": "esnext",
+		"moduleResolution": "bundler",
+		"resolveJsonModule": true,
+		"isolatedModules": true,
+		"jsx": "react-jsx",
+		"incremental": true,
+		"baseUrl": ".",
+		"plugins": [
+			{
+				"name": "next"
+			}
+		],
+		"paths": {
+			"@/components/*": [
+				"./components/*"
+			],
+			"@/hooks": [
+				"./hooks"
+			],
+			"@/hooks/*": [
+				"./hooks/*"
+			],
+			"@/interfaces": [
+				"./interfaces"
+			],
+			"@/interfaces/*": [
+				"./interfaces/*"
+			],
+			"@/utils": [
+				"./utils"
+			],
+			"@/utils/*": [
+				"./utils/*"
+			],
+			"@/i18n": [
+				"./i18n"
+			],
+			"@/i18n/*": [
+				"./i18n/*"
+			],
+			"@/lib/utils": [
+				"./utils"
+			],
+			"@/data": [
+				"./data"
+			],
+			"@/data/*": [
+				"./data/*"
+			]
+		}
+	},
+	"include": [
+		"next-env.d.ts",
+		"**/*.ts",
+		"**/*.tsx",
+		".next/types/**/*.ts",
+		".next/dev/types/**/*.ts"
+	],
+	"exclude": [
+		"node_modules",
+		"scripts"
+	]
+}

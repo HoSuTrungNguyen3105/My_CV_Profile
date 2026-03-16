@@ -1,0 +1,101 @@
+{
+	"home": {
+		"title": "Hồ Sử Trung Nguyên - Lập trình viên Web",
+		"description": "Trang CV cá nhân của Hồ Sử Trung Nguyên, một lập trình viên Web từ Đà Nẵng, Việt Nam chuyên về các công nghệ web hiện đại.",
+		"sections": {
+			"intro": {
+				"greeting": "Xin chào, tôi là <name>Hồ Sử Trung Nguyên</name> - <role>Lập trình viên Web</role>",
+				"subtitle": "Chào mừng đến với portfolio chuyên nghiệp của tôi! Tôi đam mê tạo ra các ứng dụng web hiện đại và giải quyết các vấn đề phức tạp."
+			},
+			"projects": {
+				"name": "Dự án của tôi",
+				"title": "Dự án nổi bật",
+				"subtitle": "Bộ sưu tập các ứng dụng web và dự án tôi đã phát triển, thể hiện kỹ năng của tôi trong các công nghệ web hiện đại."
+			},
+			"git": {
+				"title": "Hoạt động gần đây",
+				"subtitle": "Xem các đóng góp gần đây của tôi trên GitHub",
+				"update": "Hoạt động được cập nhật tự động mỗi 24 giờ",
+				"button": "Xem thêm trên GitHub"
+			},
+			"professions": {
+				"name": "Kinh nghiệm",
+				"title": "Hành trình nghề nghiệp",
+				"subtitle": "Con đường sự nghiệp của tôi trong phát triển web, thể hiện các vai trò và kinh nghiệm đã định hình chuyên môn kỹ thuật của tôi.",
+				"experience": {
+					"DuyTan": {
+						"name": "Đại học Duy Tân",
+						"url": "https://duytan.edu.vn",
+						"location": "Đà Nẵng, Việt Nam",
+						"startDate": "2019",
+						"endDate": "2024",
+						"description": "Hoàn thành bằng Cử nhân ngành Công nghệ Thông tin, có được kiến thức toàn diện về phát triển phần mềm, quản lý cơ sở dữ liệu và công nghệ web.",
+						"role": "Sinh viên - Công nghệ Thông tin",
+						"skills": [
+							"JavaScript",
+							"HTML/CSS",
+							"React",
+							"Node.js",
+							"MongoDB",
+							"MySQL",
+							"Git"
+						],
+						"responsibilities": [
+							"Học các kiến thức cơ bản về khoa học máy tính",
+							"Phát triển ứng dụng web sử dụng các framework hiện đại",
+							"Làm việc với các dự án thiết kế và quản lý cơ sở dữ liệu",
+							"Tham gia các dự án phát triển phần mềm theo nhóm"
+						],
+						"achievements": [
+							"Hoàn thành thành công bằng cử nhân Công nghệ Thông tin",
+							"Có được kinh nghiệm thực tế trong phát triển web full-stack",
+							"Xây dựng nhiều ứng dụng web trong chương trình học"
+						],
+						"icon": {
+							"type": "education",
+							"url": "https://duytan.edu.vn/favicon.ico"
+						}
+					},
+					"TechIntern1": {
+						"name": "Thực tập tại Công ty Công nghệ",
+						"url": "#",
+						"location": "Đà Nẵng, Việt Nam",
+						"startDate": "2023",
+						"endDate": "2024",
+						"description": "Có được kinh nghiệm thực tế trong phát triển ứng dụng web, làm việc với API và tích hợp cơ sở dữ liệu.",
+						"role": "Thực tập sinh Phát triển Web",
+						"skills": [
+							"React",
+							"Node.js",
+							"TypeScript",
+							"Tích hợp API",
+							"Quản lý Cơ sở dữ liệu"
+						],
+						"responsibilities": [
+							"Phát triển các component frontend sử dụng React",
+							"Tích hợp API để quản lý dữ liệu",
+							"Làm việc với các tác vụ tối ưu hóa cơ sở dữ liệu",
+							"Hợp tác với các lập trình viên senior trong các dự án"
+						],
+						"achievements": [
+							"Thành công trong việc phát triển nhiều tính năng ứng dụng web",
+							"Cải thiện hiệu suất ứng dụng thông qua tối ưu hóa",
+							"Có được kinh nghiệm trong quy trình phát triển chuyên nghiệp"
+						],
+						"icon": {
+							"type": "work",
+							"url": ""
+						}
+					}
+				}
+			},
+			"contacts": {
+				"name": "Liên hệ",
+				"title": "Kết nối với tôi",
+				"tg": " tin nhắn trực tiếp qua telegram ",
+				"subtitleStart": "Có câu hỏi hoặc muốn hợp tác? Chỉ cần gửi tin nhắn cho tôi",
+				"subtitleEnd": "và tôi sẽ phản hồi sớm nhất có thể. Tôi luôn sẵn sàng cho những cơ hội mới."
+			}
+		}
+	}
+}

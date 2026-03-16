@@ -1,0 +1,7 @@
+export * from './SocialLink'
+export * from './PersonalInfo'
+export * from './Experience'
+export * from './Skills'
+export * from './Education'
+export * from './Projects'
+export * from './CVData'

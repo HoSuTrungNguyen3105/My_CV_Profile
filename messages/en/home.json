@@ -1,0 +1,101 @@
+{
+	"home": {
+		"title": "Hồ Sử Trung Nguyên - Web Developer",
+		"description": "Personal CV website of Hồ Sử Trung Nguyên, a Web Developer from Đà Nẵng, Vietnam specializing in modern web technologies.",
+		"sections": {
+			"intro": {
+				"greeting": "Hello, I'm <name>Hồ Sử Trung Nguyên</name> - <role>Web Developer</role>",
+				"subtitle": "Welcome to my professional portfolio! I'm passionate about creating modern web applications and solving complex problems."
+			},
+			"projects": {
+				"name": "My Projects",
+				"title": "Featured Projects",
+				"subtitle": "A collection of web applications and projects I've developed, showcasing my skills in modern web technologies."
+			},
+			"git": {
+				"title": "Recent Activity",
+				"subtitle": "See my recent contributions on GitHub",
+				"update": "Activity updates automatically every 24 hours",
+				"button": "View more on GitHub"
+			},
+			"professions": {
+				"name": "Experience",
+				"title": "Professional Journey",
+				"subtitle": "My career path in web development, showcasing the roles and experiences that have shaped my technical expertise.",
+				"experience": {
+					"DuyTan": {
+						"name": "Đại học Duy Tân",
+						"url": "https://duytan.edu.vn",
+						"location": "Đà Nẵng, Vietnam",
+						"startDate": "2019",
+						"endDate": "2024",
+						"description": "Completed Bachelor's degree in Information Technology, gaining comprehensive knowledge in software development, database management, and web technologies.",
+						"role": "Student - Information Technology",
+						"skills": [
+							"JavaScript",
+							"HTML/CSS",
+							"React",
+							"Node.js",
+							"MongoDB",
+							"MySQL",
+							"Git"
+						],
+						"responsibilities": [
+							"Studied core computer science fundamentals",
+							"Developed web applications using modern frameworks",
+							"Worked on database design and management projects",
+							"Participated in team-based software development projects"
+						],
+						"achievements": [
+							"Successfully completed degree in Information Technology",
+							"Gained practical experience in full-stack web development",
+							"Built several web applications as part of coursework"
+						],
+						"icon": {
+							"type": "education",
+							"url": "https://duytan.edu.vn/favicon.ico"
+						}
+					},
+					"TechIntern1": {
+						"name": "Technology Company Internship",
+						"url": "#",
+						"location": "Đà Nẵng, Vietnam",
+						"startDate": "2023",
+						"endDate": "2024",
+						"description": "Gained hands-on experience in web application development, working with APIs and database integration.",
+						"role": "Web Development Intern",
+						"skills": [
+							"React",
+							"Node.js",
+							"TypeScript",
+							"API Integration",
+							"Database Management"
+						],
+						"responsibilities": [
+							"Developed frontend components using React",
+							"Integrated APIs for data management",
+							"Worked on database optimization tasks",
+							"Collaborated with senior developers on projects"
+						],
+						"achievements": [
+							"Successfully delivered multiple web application features",
+							"Improved application performance through optimization",
+							"Gained experience in professional development workflows"
+						],
+						"icon": {
+							"type": "work",
+							"url": ""
+						}
+					}
+				}
+			},
+			"contacts": {
+				"name": "Contact",
+				"title": "Get in Touch",
+				"tg": " with a direct message on telegram ",
+				"subtitleStart": "Have a question or want to work together? Just send me a message",
+				"subtitleEnd": "and I'll respond as soon as possible. I'm always open to new opportunities."
+			}
+		}
+	}
+}
