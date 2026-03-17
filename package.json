@@ -4,7 +4,12 @@
   "description": "Personal CV website of Hồ Sử Trung Nguyên - Web Developer",
   "author": "Hồ Sử Trung Nguyên",
   "private": true,
+  "engines": {
+    "node": ">=20.9.0",
+    "npm": ">=10.0.0"
+  },
   "scripts": {
+    "check-node": "node check-node-version.js",
     "dev": "next dev",
     "build": "next build",
     "start": "npx serve@latest out",

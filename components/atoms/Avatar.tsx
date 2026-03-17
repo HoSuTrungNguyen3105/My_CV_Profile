@@ -25,7 +25,7 @@ function getStatusColor(status: string = 'offline'): string {
 }
 
 export default function Avatar() {
-	const [avatar /*, setAvatar */] = useState<string>('https://github.com/hosytrungnguyen.png');
+	const [avatar /*, setAvatar */] = useState<string>('https://github.com/HoSuTrungNguyen3105.png');
 	const { status } = useLanyardContext();
 
 	const statusColor = getStatusColor(status?.discord_status);

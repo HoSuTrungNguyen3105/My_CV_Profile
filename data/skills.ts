@@ -14,10 +14,17 @@ export const skillsData: SkillsData = {
             icon: 'react'
           },
           {
+            name: 'Next.js',
+            level: 'intermediate',
+            category: 'frameworks',
+            yearsOfExperience: 1,
+            icon: 'nextjs'
+          },
+          {
             name: 'TypeScript',
             level: 'intermediate',
             category: 'languages',
-            yearsOfExperience: 1,
+            yearsOfExperience: 2,
             icon: 'typescript'
           },
           {
@@ -33,6 +40,13 @@ export const skillsData: SkillsData = {
             category: 'frontend',
             yearsOfExperience: 3,
             icon: 'html5'
+          },
+          {
+            name: 'Tailwind CSS',
+            level: 'intermediate',
+            category: 'frontend',
+            yearsOfExperience: 1,
+            icon: 'tailwindcss'
           }
         ]
       },
@@ -47,10 +61,17 @@ export const skillsData: SkillsData = {
             icon: 'react'
           },
           {
+            name: 'Next.js',
+            level: 'intermediate',
+            category: 'frameworks',
+            yearsOfExperience: 1,
+            icon: 'nextjs'
+          },
+          {
             name: 'TypeScript',
             level: 'intermediate',
             category: 'languages',
-            yearsOfExperience: 1,
+            yearsOfExperience: 2,
             icon: 'typescript'
           },
           {
@@ -66,6 +87,13 @@ export const skillsData: SkillsData = {
             category: 'frontend',
             yearsOfExperience: 3,
             icon: 'html5'
+          },
+          {
+            name: 'Tailwind CSS',
+            level: 'intermediate',
+            category: 'frontend',
+            yearsOfExperience: 1,
+            icon: 'tailwindcss'
           }
         ]
       }

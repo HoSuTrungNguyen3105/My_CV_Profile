@@ -4,6 +4,54 @@ export const experienceData: ExperienceData = {
   experiences: [
     {
       vi: {
+        id: 'frontend-dev-hiweb',
+        company: 'Hiweb Company',
+        position: 'Frontend Developer',
+        location: 'Đà Nẵng, Việt Nam',
+        startDate: '2024-06',
+        endDate: '2024-12',
+        description: 'Phát triển và duy trì website Hiweb.id với các công nghệ frontend hiện đại',
+        responsibilities: [
+          'Phát triển giao diện người dùng cho website Hiweb.id',
+          'Tối ưu hóa hiệu suất và trải nghiệm người dùng',
+          'Làm việc với team backend để tích hợp API',
+          'Đảm bảo responsive design trên mọi thiết bị',
+          'Thực hiện code review và maintain code quality'
+        ],
+        technologies: ['React', 'TypeScript', 'Next.js', 'Tailwind CSS', 'JavaScript', 'HTML/CSS'],
+        achievements: [
+          'Xây dựng thành công website Hiweb.id với giao diện hiện đại',
+          'Cải thiện tốc độ tải trang 40% thông qua tối ưu hóa',
+          'Đảm bảo website responsive 100% trên mobile và desktop'
+        ],
+        type: 'full-time'
+      },
+      en: {
+        id: 'frontend-dev-hiweb',
+        company: 'Hiweb Company',
+        position: 'Frontend Developer',
+        location: 'Da Nang, Vietnam',
+        startDate: '2024-06',
+        endDate: '2024-12',
+        description: 'Developed and maintained Hiweb.id website using modern frontend technologies',
+        responsibilities: [
+          'Developed user interface for Hiweb.id website',
+          'Optimized performance and user experience',
+          'Collaborated with backend team for API integration',
+          'Ensured responsive design across all devices',
+          'Conducted code reviews and maintained code quality'
+        ],
+        technologies: ['React', 'TypeScript', 'Next.js', 'Tailwind CSS', 'JavaScript', 'HTML/CSS'],
+        achievements: [
+          'Successfully built Hiweb.id website with modern interface',
+          'Improved page loading speed by 40% through optimization',
+          'Achieved 100% responsive design on mobile and desktop'
+        ],
+        type: 'full-time'
+      }
+    },
+    {
+      vi: {
         id: 'intern-tech-company-1',
         company: 'Công ty Công nghệ ABC',
         position: 'Thực tập sinh Phát triển Web',

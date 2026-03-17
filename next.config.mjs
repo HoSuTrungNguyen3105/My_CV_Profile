@@ -41,11 +41,9 @@ const nextConfig = {
 	reactStrictMode: true,
 	trailingSlash: false,
 	poweredByHeader: false, // Remove X-Powered-By header
-	compress: true, // Enable gzip compression
 	images: {
 		qualities: [50, 75], // Reduced image qualities for faster loading
 		unoptimized: true,
-		formats: ['image/webp', 'image/avif'], // Modern image formats
 		remotePatterns: [
 			{
 				protocol: 'https',
@@ -60,29 +58,7 @@ const nextConfig = {
 				hostname: 'avatars.githubusercontent.com'
 			}
 		]
-	},
-	// Performance optimizations
-	experimental: {
-		optimizeCss: true, // Enable CSS optimization
-		optimizePackageImports: ['framer-motion', 'next-intl'], // Optimize specific packages
-	},
-	// Webpack optimizations
-	webpack: (config, { dev, isServer }) => {
-		if (!dev && !isServer) {
-			// Production client-side optimizations
-			config.optimization.splitChunks = {
-				chunks: 'all',
-				cacheGroups: {
-					vendor: {
-						test: /[\\/]node_modules[\\/]/,
-						name: 'vendors',
-						chunks: 'all',
-					},
-				},
-			};
-		}
-		return config;
-	},
+	}
 }
 
 const PLUGINS = [withPWA, withNextIntl];

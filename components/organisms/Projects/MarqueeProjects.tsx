@@ -61,7 +61,7 @@ export default function MarqueeProjects({ projects, rows }: MarqueeProjectsHoriz
 									<CarouselItem className={'basis-auto'} key={i}>
 										<ProjectCard url={project.html_url || project.homepage}
 													 owner={project.owner.login}
-													 thumbnail={project.owner.login !== 'hosytrungnguyen' ? project.owner.avatar_url : 'icons/github_gradient.svg'}
+													 thumbnail={project.owner.login !== 'HoSuTrungNguyen3105' ? project.owner.avatar_url : 'icons/github_gradient.svg'}
 													 title={project.name} description={project.description}
 													 metrics={{
 														 stars: project.stargazers_count,

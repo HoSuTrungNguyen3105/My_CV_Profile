@@ -18,7 +18,7 @@ const formatter = new Intl.DateTimeFormat('en-US', {
 	day: 'numeric'
 });
 
-export default function GithubActivity({ username = 'hosytrungnguyen', className }: GitHubCalendarProps) {
+export default function GithubActivity({ username = 'HoSuTrungNguyen3105', className }: GitHubCalendarProps) {
 	const { resolvedTheme } = useTheme();
 	const t = useTranslations('home.sections.git');
 	const mounted = useMounted();

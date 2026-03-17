@@ -9,6 +9,8 @@ import GithubActivity from "../../molecules/GithubActivity";
 import { useQuery } from "@tanstack/react-query";
 import GridProjects from "./GridProjects";
 import { useTranslations } from "next-intl";
+import { projectsData } from "@/data/projects";
+import { useLocale } from "next-intl";
 
 interface ProjectsProps {
 	type: "marquee" | "grid";
@@ -16,25 +18,41 @@ interface ProjectsProps {
 }
 
 export default function Projects({ type, background }: ProjectsProps): JSX.Element {
+	const locale = useLocale() as 'vi' | 'en';
+	
 	const {
 		isLoading: loading,
 		error,
 		data: projects,
 	} = useQuery({
-		queryKey: ["projects"],
+		queryKey: ["projects", locale],
 		queryFn: async () => {
-			const response = await fetch(
-				"https://raw.githubusercontent.com/hosytrungnguyen/personal-cv-website/refs/heads/master/assets/projects.json",
-			);
-			if (!response.ok) {
-				throw new Error("Failed to fetch projects");
-			}
-			return response.json();
+			// Use local data and transform it to match expected format
+			const localProjects = projectsData.projects.map(project => {
+				const localeData = project[locale];
+				return {
+					id: localeData.id,
+					name: localeData.name,
+					description: localeData.description,
+					html_url: localeData.links?.repository || '#',
+					homepage: localeData.links?.demo || localeData.links?.repository || '#',
+					stargazers_count: 0, // Default value since we don't have this data
+					language: localeData.technologies?.[0] || 'JavaScript',
+					license: { spdx_id: 'MIT' },
+					created_at: localeData.startDate + '-01', // Convert to date format
+					owner: {
+						login: 'HoSuTrungNguyen3105',
+						avatar_url: 'https://github.com/HoSuTrungNguyen3105.png'
+					}
+				};
+			});
+			return localProjects;
 		},
+		staleTime: Infinity, // Data won't become stale
+		cacheTime: Infinity, // Cache indefinitely
 	});
 
 	const t = useTranslations('home.sections.git');
-
 
 	const isMarquee = type === "marquee";
 	const Component = isMarquee ? MarqueeProjects : GridProjects;
@@ -59,7 +77,7 @@ export default function Projects({ type, background }: ProjectsProps): JSX.Eleme
 			<GithubActivity />
 
 			<a
-				href="https://github.com/hosytrungnguyen"
+				href="https://github.com/HoSuTrungNguyen3105"
 				className="flex items-center justify-center truncate mb-3 py-3 px-4 rounded-xl surface-card text-foreground"
 			>
 				<LinkIcon className="w-4 h-4 mr-2" />

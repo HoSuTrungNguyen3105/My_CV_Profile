@@ -4,6 +4,78 @@ export const projectsData: ProjectsData = {
   projects: [
     {
       vi: {
+        id: 'hiweb-website',
+        name: 'Hiweb.id Website',
+        description: 'Website chính thức của Hiweb Company với giao diện hiện đại',
+        longDescription: 'Dự án phát triển website chính thức cho Hiweb Company với giao diện hiện đại, responsive và tối ưu hóa SEO. Website được xây dựng với Next.js và Tailwind CSS để đảm bảo hiệu suất cao và trải nghiệm người dùng tốt nhất.',
+        technologies: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Vercel'],
+        startDate: '2024-06',
+        endDate: '2024-12',
+        status: 'completed',
+        type: 'web-application',
+        role: 'Frontend Developer',
+        teamSize: 3,
+        responsibilities: [
+          'Thiết kế và phát triển giao diện người dùng',
+          'Tối ưu hóa hiệu suất và SEO',
+          'Đảm bảo responsive design',
+          'Tích hợp với backend APIs',
+          'Testing và deployment'
+        ],
+        achievements: [
+          'Website đạt điểm PageSpeed Insights 95+',
+          'Responsive hoàn hảo trên mọi thiết bị',
+          'Tích hợp thành công các tính năng động'
+        ],
+        challenges: [
+          'Tối ưu hóa hiệu suất cho nhiều loại content',
+          'Đảm bảo tương thích cross-browser',
+          'Xử lý các yêu cầu UX/UI phức tạp'
+        ],
+        links: {
+          demo: 'https://hiweb.id',
+          repository: 'https://github.com/HoSuTrungNguyen3105/hiweb_menu_digital'
+        },
+        featured: true
+      },
+      en: {
+        id: 'hiweb-website',
+        name: 'Hiweb.id Website',
+        description: 'Official website for Hiweb Company with modern interface',
+        longDescription: 'Official website development project for Hiweb Company featuring modern interface, responsive design, and SEO optimization. Built with Next.js and Tailwind CSS to ensure high performance and optimal user experience.',
+        technologies: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Vercel'],
+        startDate: '2024-06',
+        endDate: '2024-12',
+        status: 'completed',
+        type: 'web-application',
+        role: 'Frontend Developer',
+        teamSize: 3,
+        responsibilities: [
+          'Designed and developed user interface',
+          'Optimized performance and SEO',
+          'Ensured responsive design',
+          'Integrated with backend APIs',
+          'Testing and deployment'
+        ],
+        achievements: [
+          'Website achieved PageSpeed Insights score 95+',
+          'Perfect responsive design across all devices',
+          'Successfully integrated dynamic features'
+        ],
+        challenges: [
+          'Performance optimization for various content types',
+          'Ensuring cross-browser compatibility',
+          'Handling complex UX/UI requirements'
+        ],
+        links: {
+          demo: 'https://hiweb.id',
+          repository: 'https://github.com/HoSuTrungNguyen3105/hiweb_menu_digital'
+        },
+        featured: true
+      }
+    },
+    {
+      vi: {
         id: 'khoa-luan-tn',
         name: 'Khóa Luận Tốt Nghiệp',
         description: 'Dự án khóa luận tốt nghiệp với công nghệ JavaScript hiện đại',
