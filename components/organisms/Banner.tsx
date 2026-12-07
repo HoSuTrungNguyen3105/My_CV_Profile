@@ -9,7 +9,7 @@ export default function Banner() {
 	const t = useTranslations('home.sections.intro');
 	
 	return (
-		<a href="https://t.me/hosytrungnguyen"
+		<a href="https://t.me/hosutrungnguyen"
 		   className="flex items-center truncate print:hidden">
 			<AnimatedGradientText className="overflow-hidden ">
 				🚀

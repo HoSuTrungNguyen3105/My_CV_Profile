@@ -1,4 +1,4 @@
-Contact: mailto:security@hosytrungnguyen.dev
-Contact: mailto:hosytrungnguyen@gmail.com
+Contact: mailto:security@hosutrungnguyen.dev
+Contact: mailto:hosutrungnguyen@gmail.com
 Expires: 2030-12-31T23:59:59.000Z
 Preferred-Languages: en, vi

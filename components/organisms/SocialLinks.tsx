@@ -15,7 +15,7 @@ export const LINKS: SocialLink[] = [
 		isPrintable: true
 	},
 	{
-		href: 'https://t.me/hosytrungnguyen',
+		href: 'https://t.me/hosutrungnguyen',
 		icon: '/icons/telegram.svg',
 		alt: 'Telegram',
 		name: 'Telegram',
@@ -23,7 +23,7 @@ export const LINKS: SocialLink[] = [
 		isPrintable: true
 	},
 	{
-		href: 'https://instagram.com/hosytrungnguyen',
+		href: 'https://instagram.com/hosutrungnguyen',
 		icon: '/icons/instagram.svg',
 		alt: 'Instagram',
 		name: 'Instagram',
@@ -31,7 +31,7 @@ export const LINKS: SocialLink[] = [
 		isPrintable: false
 	},
 	{
-		href: 'https://twitter.com/hosytrungnguyen',
+		href: 'https://twitter.com/hosutrungnguyen',
 		icon: '/icons/twitter.svg',
 		alt: 'Twitter',
 		name: 'Twitter',
@@ -39,7 +39,7 @@ export const LINKS: SocialLink[] = [
 		isPrintable: false
 	},
 	{
-		href: 'https://www.linkedin.com/in/hosytrungnguyen/',
+		href: 'https://www.linkedin.com/in/hosutrungnguyen/',
 		icon: '/icons/linkedin.svg',
 		alt: 'LinkedIn',
 		name: 'LinkedIn',

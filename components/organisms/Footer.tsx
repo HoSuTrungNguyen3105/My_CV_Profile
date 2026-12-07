@@ -54,7 +54,7 @@ export default function Footer() {
 		{
 			title: t.footer('support'),
 			items: [
-				{ type: 'link', href: 'https://t.me/hosytrungnguyen', label: t.nav('blog') },
+				{ type: 'link', href: 'https://t.me/hosutrungnguyen', label: t.nav('blog') },
 				{ type: 'link', href: CROWDIN_PROJECT_URL, label: t.footer('translate') },
 			]
 		},
@@ -69,7 +69,7 @@ export default function Footer() {
 		{
 			title: t.footer('partners'),
 			items: [
-				{ type: 'link', href: 'https://www.jetbrains.com/?from=hosytrungnguyen', label: 'JetBrains' },
+				{ type: 'link', href: 'https://www.jetbrains.com/?from=hosutrungnguyen', label: 'JetBrains' },
 				{ type: 'link', href: CROWDIN_PROJECT_URL, label: 'Crowdin' },
 			],
 		}
@@ -223,7 +223,7 @@ export default function Footer() {
 				<p className="text-xs font-medium mb-2 text-muted-foreground">
 					© 2024 - {new Date().getFullYear()} • Built by Hồ Sử Trung Nguyên •{' '}
 					<a
-						href="https://github.com/hosytrungnguyen/personal-cv-website"
+						href="https://github.com/hosutrungnguyen/personal-cv-website"
 						className="border-b border-transparent hover:border-primary/30 transition-colors"
 					>
 						View source on GitHub

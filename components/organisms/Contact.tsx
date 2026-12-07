@@ -16,7 +16,7 @@ export default function Contact() {
 			<p className={'mx-auto max-w-[600px] text-center mt-2 text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed print:text-start! print:mx-4'}>
 				{t('subtitleStart')}
 				<a className="text-blue-500 hover:underline"
-				   href={'https://t.me/hosytrungnguyen'} target="_blank">
+				   href={'https://t.me/hosutrungnguyen'} target="_blank">
 					{t('tg')}
 				</a> {t('subtitleEnd')}
 			</p>

@@ -14,35 +14,35 @@
     </picture>
   </a>
   &emsp;
-  <a href="https://t.me/hosytrungnguyen">
+  <a href="https://t.me/hosutrungnguyen">
     <picture>
        <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/telegram.svg">
        <img src="./assets/light/telegram.svg" alt="Telegram">
     </picture>
   </a>
   &emsp;
-  <a href="https://instagram.com/hosytrungnguyen">
+  <a href="https://instagram.com/hosutrungnguyen">
     <picture>
        <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/instagram.svg">
        <img src="./assets/light/instagram.svg" alt="Instagram">
     </picture>
   </a>
   &emsp;
-  <a href="https://twitter.com/hosytrungnguyen">
+  <a href="https://twitter.com/hosutrungnguyen">
     <picture>
        <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/twitter.svg">
        <img src="./assets/light/twitter.svg" alt="Twitter">
     </picture>
   </a> 
    &emsp;
-   <a href="https://www.linkedin.com/in/hosytrungnguyen/">
+   <a href="https://www.linkedin.com/in/hosutrungnguyen/">
      <picture>
         <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/linkedin.svg">
         <img src="./assets/light/linkedin.svg" alt="LinkedIn">
      </picture>
    </a>
   &emsp;
-  <a href="mailto:contact@hosytrungnguyen.dev">
+  <a href="mailto:contact@hosutrungnguyen.dev">
     <picture>
        <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/email.svg">
        <img src="./assets/light/email.svg" alt="Email">
@@ -111,9 +111,9 @@ npm run build
 
 ## Contact
 
-- **Email**: contact@hosytrungnguyen.dev
+- **Email**: contact@hosutrungnguyen.dev
 - **Location**: Đà Nẵng, Vietnam
-- **LinkedIn**: [linkedin.com/in/hosytrungnguyen](https://www.linkedin.com/in/hosytrungnguyen/)
+- **LinkedIn**: [linkedin.com/in/hosutrungnguyen](https://www.linkedin.com/in/hosutrungnguyen/)
 - **GitHub**: [github.com/HoSuTrungNguyen3105](https://github.com/HoSuTrungNguyen3105)
 
 ---

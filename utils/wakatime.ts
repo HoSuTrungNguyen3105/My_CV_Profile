@@ -6,7 +6,7 @@ import type {
 } from '@/interfaces/wakatime';
 
 const API_BASE_URL = 'https://wakatime.com/api/v1';
-const WAKATIME_USER = 'hosytrungnguyen';
+const WAKATIME_USER = 'hosutrungnguyen';
 const DEFAULT_TIMEOUT = 15;
 const WAKATIME_REVALIDATE = 60 * 60; // 1 hour
 

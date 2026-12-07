@@ -135,7 +135,7 @@ export function createOgImageTemplate({
 				tw="relative mt-auto flex items-center justify-between text-sm text-[#cbd5f5]"
 				style={{ zIndex: 10 }}
 			>
-				<small tw="font-semibold text-[#f8fafc]">hosytrungnguyen.dev</small>
+				<small tw="font-semibold text-[#f8fafc]">hosutrungnguyen.dev</small>
 
 				<div tw="flex items-center">
 					<div

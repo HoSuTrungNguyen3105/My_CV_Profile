@@ -270,7 +270,7 @@ export default function WakatimeStats({ data }: Props) {
 
 					<div className="flex flex-col items-start gap-3 text-left md:items-end md:text-right">
 						<Link
-							href="https://wakatime.com/hosytrungnguyen"
+							href="https://wakatime.com/hosutrungnguyen"
 							className="group inline-flex items-center gap-2 rounded-full bg-primary/15 px-5 py-2 text-sm font-medium text-primary transition-colors duration-300 hover:bg-primary/25"
 							target="_blank"
 							rel="noreferrer"

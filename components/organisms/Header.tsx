@@ -15,7 +15,7 @@ export default function Header() {
 	const t = useTranslations('navigation');
 	const navLinks = [
 		{ href: '/#', label: `${t('about')}`, isExternal: false },
-		{ href: 'https://t.me/hosytrungnguyen', label: `${t('blog')}`, isExternal: true },
+		{ href: 'https://t.me/hosutrungnguyen', label: `${t('blog')}`, isExternal: true },
 		{ href: '/#projects', label: `${t('projects')}`, isExternal: false },
 		{ href: '/#contact', label: `${t('contact')}`, isExternal: false },
 	];

@@ -17,7 +17,7 @@ export default function CrowdinInContext({ enable }: Props) {
 				id="crowdin"
 				type="text/javascript"
 				dangerouslySetInnerHTML={{
-					__html: 'var _jipt = []; _jipt.push([\'project\', \'hosytrungnguyen\']);',
+					__html: 'var _jipt = []; _jipt.push([\'project\', \'hosutrungnguyen\']);',
 				}}
 			/>
 			<Script src="https://cdn.crowdin.com/jipt/jipt.js" type="text/javascript"/>
