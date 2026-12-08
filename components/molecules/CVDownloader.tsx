@@ -1,32 +1,24 @@
 'use client';
-import { useCallback } from 'react';
 import { cn } from '@/utils';
 import { DownloadIcon } from 'lucide-react';
-import { usePathname, useRouter } from 'next/navigation';
 import { useTranslations } from "next-intl";
 
 type Props = {
 	className?: string;
 }
 
-export default function CVDownloader({ className }: Props) {
-	const router = useRouter();
-	const pathname = usePathname();
-	const t = useTranslations('navigation')
-	const openPrintMode = useCallback(async () => {
-		if (pathname === '/') {
-			window.print();
-		} else {
-			router.push('/');
+// The CV file lives in the codebase at public/files/Ho_Su_Trung_Nguyen_CV.pdf
+// (served at /files/Ho_Su_Trung_Nguyen_CV.pdf). Replace that file to update the download.
+const CV_FILE_URL = '/files/Ho_Su_Trung_Nguyen_CV.pdf';
 
-			setTimeout(() => window.print(), 1000);
-		}
-	}, [pathname, router]);
+export default function CVDownloader({ className }: Props) {
+	const t = useTranslations('navigation')
 
 	return (
-		<button
+		<a
+			href={CV_FILE_URL}
+			download="Ho_Su_Trung_Nguyen_CV.pdf"
 			className={cn('print:hidden space-x-1 flex items-center justify-center px-4 h-6 rounded-xl surface-pill hover:border-primary/40 hover:bg-background/80 select-none cursor-pointer duration-200', className)}
-			onClick={openPrintMode}
 			aria-label="Download CV"
 		>
 			<DownloadIcon width={14}/>
@@ -38,6 +30,6 @@ export default function CVDownloader({ className }: Props) {
 			>
 				  {t('downloadCv')}
 				</span>
-		</button>
+		</a>
 	);
 }

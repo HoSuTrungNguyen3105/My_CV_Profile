@@ -1,5 +1,5 @@
 'use client';
-import React, { JSX, useEffect, useMemo, useState } from 'react';
+import React, { JSX, useEffect, useMemo, useRef, useState } from 'react';
 import { fetchSimpleIcons, renderSimpleIcon, SimpleIcon } from 'react-icon-cloud';
 import { useTheme } from 'next-themes';
 
@@ -99,8 +99,26 @@ export const renderCustomIcon = (icon: SimpleIcon, theme: string) => {
 function Technologies() {
 	const [iconPositions, setIconPositions] = useState<IconPosition[]>([]);
 	const { resolvedTheme } = useTheme();
+	const containerRef = useRef<HTMLUListElement>(null);
 
 	useEffect(() => {
+		// Lazy: only fetch the icon set from the CDN when this section is
+		// close to the viewport, instead of blocking the initial page load.
+		const node = containerRef.current;
+		if (!node) return;
+
+		let cancelled = false;
+		const observer = new IntersectionObserver(
+			(entries) => {
+				if (entries.some((entry) => entry.isIntersecting)) {
+					observer.disconnect();
+					loadIcons();
+				}
+			},
+			{ rootMargin: '600px' }
+		);
+
+		const loadIcons = () => {
 		const iconSlugs = [
 			'nestjs',
 			'javascript',
@@ -120,9 +138,17 @@ function Technologies() {
 		];
 
 		fetchSimpleIcons({ slugs: iconSlugs }).then((iconData: IconData) => {
+			if (cancelled) return;
 			const icons = Object.values(iconData.simpleIcons);
 			setIconPositions(createIconPositions(icons));
 		});
+		};
+
+		observer.observe(node);
+		return () => {
+			cancelled = true;
+			observer.disconnect();
+		};
 	}, []);
 
 	const renderedIcons = useMemo(() => {
@@ -143,7 +169,7 @@ function Technologies() {
 	}, [iconPositions, resolvedTheme]);
 
 	return (
-		<ul className="-z-1 hidden sm:flex print:hidden absolute bottom-0 w-full h-[100vh] overflow-hidden">
+		<ul ref={containerRef} className="-z-1 hidden sm:flex print:hidden absolute bottom-0 w-full h-[100vh] overflow-hidden">
 			{renderedIcons.map((icon, index) => (
 				<li
 					key={`technology-${index}`}
