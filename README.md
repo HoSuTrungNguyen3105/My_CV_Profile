@@ -34,15 +34,15 @@
        <img src="./assets/light/twitter.svg" alt="Twitter">
     </picture>
   </a> 
-   &emsp;
+   <!-- &emsp;
    <a href="https://www.linkedin.com/in/hosutrungnguyen/">
      <picture>
         <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/linkedin.svg">
         <img src="./assets/light/linkedin.svg" alt="LinkedIn">
      </picture>
-   </a>
+   </a> -->
   &emsp;
-  <a href="mailto:contact@hosutrungnguyen.dev">
+  <a href="mailto:hosutrungnguyen3105@gmail.com">
     <picture>
        <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/email.svg">
        <img src="./assets/light/email.svg" alt="Email">
@@ -111,7 +111,7 @@ npm run build
 
 ## Contact
 
-- **Email**: contact@hosutrungnguyen.dev
+- **Email**: [EMAIL_ADDRESS]
 - **Location**: Đà Nẵng, Vietnam
 - **LinkedIn**: [linkedin.com/in/hosutrungnguyen](https://www.linkedin.com/in/hosutrungnguyen/)
 - **GitHub**: [github.com/HoSuTrungNguyen3105](https://github.com/HoSuTrungNguyen3105)
