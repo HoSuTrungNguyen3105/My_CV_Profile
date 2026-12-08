@@ -4,136 +4,88 @@ export const experienceData: ExperienceData = {
   experiences: [
     {
       vi: {
-        id: 'frontend-dev-hiweb',
-        company: 'Hiweb Company',
-        position: 'Frontend Developer',
+        id: 'web-developer-hiweb',
+        company: 'HiWeb.Vn Company Limited',
+        position: 'Web Developer',
         location: 'Đà Nẵng, Việt Nam',
-        startDate: '2024-06',
-        endDate: '2024-12',
-        description: 'Phát triển và duy trì website Hiweb.id với các công nghệ frontend hiện đại',
+        startDate: '2025-12',
+        endDate: '2026-11',
+        description: 'Phát triển và duy trì các ứng dụng web gồm hệ thống ERP, nền tảng thiệp cưới online, website menu và các site WordPress; bàn giao tính năng frontend và hỗ trợ dịch vụ backend.',
         responsibilities: [
-          'Phát triển giao diện người dùng cho website Hiweb.id',
-          'Tối ưu hóa hiệu suất và trải nghiệm người dùng',
-          'Làm việc với team backend để tích hợp API',
-          'Đảm bảo responsive design trên mọi thiết bị',
-          'Thực hiện code review và maintain code quality'
+          'Xây dựng và nâng cấp tính năng frontend lẫn backend bằng PHP, JavaScript và Node.js; phát triển RESTful API và logic nghiệp vụ, quản lý tương tác cơ sở dữ liệu cho luồng dữ liệu client-server tin cậy',
+          'Xây dựng component tái sử dụng, form, modal, giao diện editor và layout responsive theo thiết kế Figma và yêu cầu dự án',
+          'Xây dựng và duy trì các workflow tự động hóa bằng n8n để tinh gọn quy trình nghiệp vụ và tích hợp dịch vụ',
+          'Cải thiện SEO, dùng công cụ AI để xử lý sự cố và hỗ trợ phát triển, tối ưu hiệu năng và chức năng hệ thống hiện có',
+          'Xử lý sự cố ứng dụng, duy trì tính năng hiện tại và phối hợp triển khai với các thành viên trong nhóm'
         ],
-        technologies: ['React', 'TypeScript', 'Next.js', 'Tailwind CSS', 'JavaScript', 'HTML/CSS'],
+        technologies: ['PHP', 'JavaScript', 'Node.js', 'React', 'Next.js', 'TypeScript', 'WordPress', 'n8n', 'REST API'],
         achievements: [
-          'Xây dựng thành công website Hiweb.id với giao diện hiện đại',
-          'Cải thiện tốc độ tải trang 40% thông qua tối ưu hóa',
-          'Đảm bảo website responsive 100% trên mobile và desktop'
+          'Đóng góp cho nền tảng ERP thiệp cưới Hiweb ID, hệ thống menu online và website công ty hiweb.vn',
+          'Tự động hóa nhiều quy trình nghiệp vụ bằng workflow n8n'
         ],
         type: 'full-time'
       },
       en: {
-        id: 'frontend-dev-hiweb',
-        company: 'Hiweb Company',
-        position: 'Frontend Developer',
+        id: 'web-developer-hiweb',
+        company: 'HiWeb.Vn Company Limited',
+        position: 'Web Developer',
         location: 'Da Nang, Vietnam',
-        startDate: '2024-06',
-        endDate: '2024-12',
-        description: 'Developed and maintained Hiweb.id website using modern frontend technologies',
+        startDate: '2025-12',
+        endDate: '2026-11',
+        description: 'Developed and maintained web applications, including ERP systems, online wedding invitation platforms, menu websites, and WordPress sites; delivered frontend features and supported backend services.',
         responsibilities: [
-          'Developed user interface for Hiweb.id website',
-          'Optimized performance and user experience',
-          'Collaborated with backend team for API integration',
-          'Ensured responsive design across all devices',
-          'Conducted code reviews and maintained code quality'
+          'Built and enhanced frontend and backend features using PHP, JavaScript, and Node.js; developed RESTful APIs and business logic, and managed database interactions for reliable client-server data flow',
+          'Built reusable components, forms, modals, editor interfaces, and responsive layouts based on Figma designs and project requirements',
+          'Built and maintained automation workflows with n8n to streamline business processes and integrate services',
+          'Implemented SEO improvements, used AI tools to troubleshoot issues and support development, and optimized application performance and existing system functionality',
+          'Troubleshot application issues, maintained existing features, and coordinated implementation with team members'
         ],
-        technologies: ['React', 'TypeScript', 'Next.js', 'Tailwind CSS', 'JavaScript', 'HTML/CSS'],
+        technologies: ['PHP', 'JavaScript', 'Node.js', 'React', 'Next.js', 'TypeScript', 'WordPress', 'n8n', 'REST API'],
         achievements: [
-          'Successfully built Hiweb.id website with modern interface',
-          'Improved page loading speed by 40% through optimization',
-          'Achieved 100% responsive design on mobile and desktop'
+          'Contributed to the Hiweb ID wedding ERP platform, the online menu system, and the hiweb.vn company website',
+          'Automated business processes with n8n workflows'
         ],
         type: 'full-time'
       }
     },
     {
       vi: {
-        id: 'intern-tech-company-1',
-        company: 'Công ty Công nghệ ABC',
-        position: 'Thực tập sinh Phát triển Web',
+        id: 'intern-web-developer-fpt-software',
+        company: 'FPT Software',
+        position: 'Intern Web Developer',
         location: 'Đà Nẵng, Việt Nam',
-        startDate: '2023-06',
-        endDate: '2023-08',
-        description: 'Thực tập phát triển ứng dụng web với React và Node.js',
+        startDate: '2025-03',
+        endDate: '2025-09',
+        description: 'Phát triển giao diện ứng dụng web bằng React và TypeScript, tích hợp với dịch vụ backend Java (Spring Boot).',
         responsibilities: [
-          'Phát triển giao diện người dùng với React và TypeScript',
-          'Tích hợp API RESTful với backend',
-          'Tối ưu hóa hiệu suất ứng dụng web',
-          'Làm việc nhóm theo phương pháp Agile'
+          'Phát triển giao diện ứng dụng web bằng React và TypeScript',
+          'Triển khai xác thực người dùng, giao diện quản lý dữ liệu và tích hợp RESTful API',
+          'Phối hợp với các developer giàu kinh nghiệm về chất lượng và khả năng bảo trì code; sử dụng Git/GitHub, Postman và quy trình Agile/Scrum',
+          'Đóng góp cho một dự án nội bộ của LG, tập trung vào phát triển React + TypeScript, cải thiện UI/UX và component tái sử dụng'
         ],
-        technologies: ['React', 'TypeScript', 'Node.js', 'MongoDB', 'Git'],
+        technologies: ['React', 'TypeScript', 'Java', 'Spring Boot', 'REST API', 'Git', 'Postman'],
         achievements: [
-          'Hoàn thành dự án thực tập với đánh giá xuất sắc',
-          'Cải thiện hiệu suất tải trang 30%'
+          'Hoàn thành kỳ thực tập với đóng góp cho dự án nội bộ của LG'
         ],
         type: 'internship'
       },
       en: {
-        id: 'intern-tech-company-1',
-        company: 'ABC Technology Company',
-        position: 'Web Development Intern',
+        id: 'intern-web-developer-fpt-software',
+        company: 'FPT Software',
+        position: 'Intern Web Developer',
         location: 'Da Nang, Vietnam',
-        startDate: '2023-06',
-        endDate: '2023-08',
-        description: 'Internship in web application development with React and Node.js',
+        startDate: '2025-03',
+        endDate: '2025-09',
+        description: 'Developed web application interfaces using React and TypeScript, integrating with Java (Spring Boot) backend services.',
         responsibilities: [
-          'Developed user interfaces with React and TypeScript',
-          'Integrated RESTful APIs with backend services',
-          'Optimized web application performance',
-          'Worked in team using Agile methodology'
+          'Developed web application interfaces using React and TypeScript',
+          'Implemented user authentication, data management interfaces, and RESTful API integration',
+          'Collaborated with senior developers on code quality and maintainability; used Git/GitHub, Postman, and Agile/Scrum workflows',
+          'Contributed to an internal LG project, focusing on React + TypeScript development, UI/UX improvements, and reusable components'
         ],
-        technologies: ['React', 'TypeScript', 'Node.js', 'MongoDB', 'Git'],
+        technologies: ['React', 'TypeScript', 'Java', 'Spring Boot', 'REST API', 'Git', 'Postman'],
         achievements: [
-          'Completed internship project with excellent evaluation',
-          'Improved page loading performance by 30%'
-        ],
-        type: 'internship'
-      }
-    },
-    {
-      vi: {
-        id: 'intern-tech-company-2',
-        company: 'Công ty Phần mềm XYZ',
-        position: 'Thực tập sinh Full-stack Developer',
-        location: 'Đà Nẵng, Việt Nam',
-        startDate: '2024-01',
-        endDate: '2024-03',
-        description: 'Phát triển ứng dụng quản lý khách sạn với stack MERN',
-        responsibilities: [
-          'Thiết kế và phát triển database với MongoDB',
-          'Xây dựng API backend với Express.js',
-          'Phát triển frontend responsive với React',
-          'Triển khai ứng dụng lên cloud platform'
-        ],
-        technologies: ['React', 'Node.js', 'Express.js', 'MongoDB', 'HTML/CSS', 'JavaScript'],
-        achievements: [
-          'Phát triển thành công hệ thống đặt phòng khách sạn',
-          'Tích hợp thành công hệ thống thanh toán online'
-        ],
-        type: 'internship'
-      },
-      en: {
-        id: 'intern-tech-company-2',
-        company: 'XYZ Software Company',
-        position: 'Full-stack Developer Intern',
-        location: 'Da Nang, Vietnam',
-        startDate: '2024-01',
-        endDate: '2024-03',
-        description: 'Developed hotel management application with MERN stack',
-        responsibilities: [
-          'Designed and developed database with MongoDB',
-          'Built backend API with Express.js',
-          'Developed responsive frontend with React',
-          'Deployed application to cloud platform'
-        ],
-        technologies: ['React', 'Node.js', 'Express.js', 'MongoDB', 'HTML/CSS', 'JavaScript'],
-        achievements: [
-          'Successfully developed hotel booking system',
-          'Successfully integrated online payment system'
+          'Completed the internship contributing to an internal LG project'
         ],
         type: 'internship'
       }
