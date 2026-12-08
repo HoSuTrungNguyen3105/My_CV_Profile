@@ -1,7 +1,7 @@
 # Personal CV Website
 
 <div align="center">
-  <h3>Hello, I'm Hồ Sử Trung Nguyên - Web Developer</h3>
+  <h3>Hello, I'm Hồ Sử Trung Nguyên - Full-stack Developer</h3>
 
   <p>
     Personal CV website showcasing my professional journey and technical skills
@@ -52,7 +52,16 @@
 
 ## About
 
-This is the personal CV website of Hồ Sử Trung Nguyên, a Web Developer from Đà Nẵng, Vietnam. The website showcases professional experience, technical skills, and educational background.
+This is the personal CV website of Hồ Sử Trung Nguyên, a Full-stack Developer from Đà Nẵng, Vietnam with over 1 year of hands-on experience building web applications, ERP systems, and business websites (HiWeb.Vn, FPT Software). The website showcases professional experience, technical skills, and educational background.
+
+## Featured Projects
+
+- **EduPlay — Educational Games Platform**: live learn-through-play web app (70+ games, 10 subjects, role-based dashboards, AI Studio) — [repo](https://github.com/HoSuTrungNguyen3105/educational-games) · [live](https://hosutrungnguyen3105.github.io/educational-games)
+- **MindFlow AI — AI Knowledge Hub**: multi-model AI chat, AI Agent Studio, multi-agent workflows and n8n integration — [repo](https://github.com/HoSuTrungNguyen3105/AI_Knowledge_Hub_Intelligent_Document_Assistant) · [live](https://ai-knowledge-hub-intelligent-document-cmfu.onrender.com/dashboard)
+- **ReUseHub — Reuse Marketplace (GIVE / SWAP / SELL)**: GraphQL/Apollo + MongoDB Atlas marketplace with Lost & Found — [repo](https://github.com/HoSuTrungNguyen3105/MarketPlace)
+- **iPhone Smart Hub**: iOS shortcuts & workflows hub with MongoDB server API and a Groq AI Assistant — [repo](https://github.com/HoSuTrungNguyen3105/iPhone-Smart-Hub)
+- **Daily UI Lab**: client-only AI component studio with an 88-concept interactive library — [repo](https://github.com/HoSuTrungNguyen3105/daily-UI-lab) · [live](https://hosutrungnguyen3105.github.io/daily-UI-lab)
+- **Local Manga Translator**: browser-based manga translation tool — [repo](https://github.com/HoSuTrungNguyen3105/local-manga-translator-ts) · [live](https://hosutrungnguyen3105.github.io/local-manga-translator-ts)
 
 ## Requirements
 
@@ -118,4 +127,4 @@ npm run build
 
 ---
 
-© 2024 Hồ Sử Trung Nguyên. All rights reserved.
+© 2026 Hồ Sử Trung Nguyên. All rights reserved.
