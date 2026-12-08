@@ -30,7 +30,7 @@ export default function StarsGrid({ stars }: Props) {
 		if (!mounted || !isDarkMode) return;
 
 		const updateStars = () => {
-			const newCount = Math.min(Math.floor(window.innerWidth / 10), stars || 80);
+			const newCount = Math.min(Math.floor(window.innerWidth / 28), Math.min(stars || 40, 40)); // Capped: too many animated stars caused scroll lag
 			setStarsCount(newCount);
 			setCurrentWidth(window.innerWidth);
 			setStarsData(
